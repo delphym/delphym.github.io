@@ -64,7 +64,7 @@
   {
     "prjFolder": "HJunite",
     "title": "HamiltonJet Unite",
-    "description": "Web app for planning and tracking manufacturing jobs at HamiltonJet",
+    "description": "Web app for planning and tracking manufacturing jobs at HamiltonJet.",
     "development": "HJ Unite is an internal manufacturing scheduling web app developed for HamiltonJet. I contributed as a Java contractor, modernising backend APIs, improving legacy UI with JSF/PrimeFaces, and integration with the M3 ERP system.",
     "mainImage": "hjunite.png",
     "additionalImages": [
@@ -138,6 +138,45 @@
     }
   },
   {
+    "prjFolder": "DevCheck",
+    "title": "DevCheck Innovations Website",
+    "description": "A portfolio and enquiry site for my Christchurch-based software consultancy.",
+    "development": "Built a responsive React and TypeScript website with custom CSS and deployed it to Cloudflare Workers on my own domain.",
+    "mainImage": "devcheck-1.png",
+    "additionalImages": [
+      "devcheck-2.png",
+      "devcheck-3.png"
+    ],
+    "techStack": [
+      {
+        "name": "CSS",
+        "icon": "faCss"
+      },
+      {
+        "name": "JavaScript",
+        "icon": "faJs"
+      },
+      {
+        "name": "TypeScript",
+        "icon": "images/typescript-svgrepo-com.svg"
+      },
+      {
+        "name": "React",
+        "icon": "faReact"
+      }
+    ],
+    "objectives": [
+        "Showcase software development, systems integration and test automation services.",
+        "Illustrate how a Playwright report helps diagnose a failed test, using demo data.",
+        "Present original aerial video from Avana Passage, Rarotonga.",
+        "Make project enquiries easy through a dedicated business email address."
+      ],
+    "links": {
+      "deployment": "https://devcheckinnovations.com/",
+      "github": "https://github.com/delphym/DevCheck.web"
+    }
+  },
+  {
     "prjFolder": "Sheila-AfricanTouch",
     "title": "Hair Braiding Salon",
     "description": "African Touch – Hair Braiding is a business web presentation.",
@@ -182,7 +221,7 @@
   {
     "prjFolder": "StellarShare",
     "title": "Stellar Share",
-    "description": "Community sharing app with a sci-fi theme",
+    "description": "Community sharing app with a sci-fi theme.",
     "development": "This app was created in a group of 6 developers as our final group project for Dev Academy Aotearoa. It is a community item sharing / borrowing app with a fun sci-fi theme and focus on the social aspects of the community.",
     "mainImage": "StellarShare.webp",
     "additionalImages": [
@@ -367,7 +406,7 @@
   {
     "prjFolder": "Pokies",
     "title": "Query 'em All App",
-    "description": "Simple site that pulls pokemon info from the public Poké API",
+    "description": "Simple site that pulls pokemon info from the public Poké API.",
     "development": "This app was one of the first I built as a part of my study at Dev Academy Aotearoa. It is a simple app that pulls information on all pokemon from the publicly available poke API, and displays info on each one.",
     "mainImage": "poki-go.jpg",
     "additionalImages": [
@@ -407,7 +446,7 @@
   {
     "prjFolder": "APIs",
     "title": "Collection of simple API Apps",
-    "description": "A site that pulls data from a number of public APIs",
+    "description": "A site that pulls data from a number of public APIs.",
     "development": "This simple site is one of the first plays with consuming clientside APIs. I created that of my study at Dev Academy Aotearoa. It is a simple app that pulls information from publicly available APIs to practice querying in React and Typescript, and displays info on each one.",
     "mainImage": "APICalls.jpg",
     "additionalImages": [
